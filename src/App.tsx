@@ -200,7 +200,7 @@ export default function App() {
   const [uploadFiles, setUploadFiles] = useState<UploadFile[]>([]);
   const [form] = Form.useForm();
   const [msg, contextHolder] = message.useMessage();
-  const { theme } = useTheme();
+  const { theme, palette } = useTheme();
   const navigation = usePageNavigation(
     route,
     () => ({
@@ -396,7 +396,7 @@ export default function App() {
   if (error)
     return (
       <div className="state-screen">
-        <TechBackdrop theme={theme} />
+        <TechBackdrop theme={theme} palette={palette} />
         <Result
           status="error"
           title="门户数据加载失败"
@@ -410,7 +410,7 @@ export default function App() {
   if (!data)
     return (
       <div className="state-screen">
-        <TechBackdrop theme={theme} />
+        <TechBackdrop theme={theme} palette={palette} />
         <div className="loading">
           <span className="loading-mark" />
           <p>正在载入模板数据…</p>
@@ -1951,7 +1951,7 @@ export default function App() {
           url={referenceUrl}
           onClose={() => setReferenceUrl("")}
         />
-        <TechBackdrop theme={theme} />
+        <TechBackdrop theme={theme} palette={palette} />
         <a
           className="skip-link"
           href="#main-content"

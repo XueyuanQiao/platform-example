@@ -7,19 +7,41 @@
     <meta name="theme-color" content="#0c0d10" />
     <script>
       try {
-        var t = localStorage.getItem("platform-example.theme");
-        var mode = t === "light" ? "light" : "dark";
+        var raw = localStorage.getItem("platform-example.theme");
+        var legacyPal = localStorage.getItem("platform-example.palette");
+        var preset = "classic-dark";
+        if (
+          raw === "classic-light" ||
+          raw === "classic-dark" ||
+          raw === "nebula-light" ||
+          raw === "nebula-dark"
+        ) {
+          preset = raw;
+        } else if (raw === "light" || raw === "dark") {
+          preset = (legacyPal === "nebula" ? "nebula" : "classic") + "-" + raw;
+        }
+        var parts = preset.split("-");
+        var palette = parts[0];
+        var mode = parts[1];
         document.documentElement.dataset.theme = mode;
+        document.documentElement.dataset.palette = palette;
+        var colors = {
+          "classic-light": "#f2f5f3",
+          "classic-dark": "#0c0d10",
+          "nebula-light": "#f7f1eb",
+          "nebula-dark": "#071326",
+        };
         document
           .querySelector('meta[name="theme-color"]')
-          ?.setAttribute("content", mode === "light" ? "#f2f5f3" : "#0c0d10");
+          ?.setAttribute("content", colors[preset] || "#0c0d10");
       } catch (e) {
         document.documentElement.dataset.theme = "dark";
+        document.documentElement.dataset.palette = "classic";
       }
     </script>
     <meta
       name="description"
-      content="Platform Portal Template：双主题、动态背景与里程碑交互展示门户模板。"
+      content="Platform Portal Template：四主题单选切换、动态背景与里程碑交互展示门户模板。"
     />
     <title>PLATFORM · 工程门户与里程碑模板</title>
   </head>

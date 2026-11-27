@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import type { ThemeMode } from "../theme";
+import type { ThemeMode, ThemePalette } from "../theme";
 
 type Rgb = [number, number, number];
 type Palette = {
@@ -11,22 +11,42 @@ type Palette = {
   additive: boolean;
 };
 
-const palettes: Record<ThemeMode, Palette> = {
-  dark: {
-    low: [196, 138, 62],
-    high: [246, 212, 146],
-    scan: [72, 218, 176],
-    star: [245, 226, 190],
-    alpha: 0.9,
-    additive: true,
+const palettes: Record<ThemePalette, Record<ThemeMode, Palette>> = {
+  classic: {
+    dark: {
+      low: [196, 138, 62],
+      high: [246, 212, 146],
+      scan: [72, 218, 176],
+      star: [245, 226, 190],
+      alpha: 0.9,
+      additive: true,
+    },
+    light: {
+      low: [15, 110, 88],
+      high: [184, 124, 36],
+      scan: [28, 128, 152],
+      star: [166, 115, 38],
+      alpha: 0.52,
+      additive: false,
+    },
   },
-  light: {
-    low: [15, 110, 88],
-    high: [184, 124, 36],
-    scan: [28, 128, 152],
-    star: [166, 115, 38],
-    alpha: 0.52,
-    additive: false,
+  nebula: {
+    dark: {
+      low: [54, 137, 255],
+      high: [190, 120, 255],
+      scan: [83, 245, 219],
+      star: [255, 201, 154],
+      alpha: 0.95,
+      additive: true,
+    },
+    light: {
+      low: [201, 93, 63],
+      high: [116, 87, 200],
+      scan: [0, 143, 154],
+      star: [112, 81, 192],
+      alpha: 0.5,
+      additive: false,
+    },
   },
 };
 
@@ -40,14 +60,20 @@ const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
  * 扫描光带周期性推向镜头，鼠标位置会在曲面上隆起并激起涟漪。
  * 页面隐藏时暂停；开启“减少动态效果”时只绘制一帧。
  */
-export default function ParticleField({ theme }: { theme: ThemeMode }) {
+export default function ParticleField({
+  theme,
+  palette: paletteKey,
+}: {
+  theme: ThemeMode;
+  palette: ThemePalette;
+}) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx) return;
-    const palette = palettes[theme];
+    const palette = palettes[paletteKey][theme];
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
@@ -233,7 +259,7 @@ export default function ParticleField({ theme }: { theme: ThemeMode }) {
       window.removeEventListener("pointermove", onMove);
       document.documentElement.removeEventListener("pointerleave", onLeave);
     };
-  }, [theme]);
+  }, [theme, paletteKey]);
 
   return <canvas ref={canvasRef} className="particle-field" aria-hidden="true" />;
 }

@@ -1,6 +1,6 @@
 /* ==========================================================================
    PLATFORM · 工程门户与里程碑模板
-   设计系统：浅色「云母松烟」与深色「曜石流金」两套令牌，共用一套组件样式。
+   设计系统：支持「流金（云母松烟 / 曜石流金）」与「星云（暖砂赤陶 / 深海星云）」双色系四套令牌，共用一套组件样式。
    ========================================================================== */
 
 @property --spot-o {
@@ -164,6 +164,135 @@
   --tone-purple: #46c9a2;
   --tone-teal: #76c7d6;
   --tone-orange: #df8568;
+}
+
+/* ---------- 星云 · 浅色：暖砂赤陶 ---------- */
+:root[data-palette="nebula"],
+:root[data-palette="nebula"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f1eb;
+  --surface: rgb(255 250 246 / 0.86);
+  --surface-strong: rgb(255 253 251 / 0.95);
+  --surface-solid: #fffaf6;
+  --surface-2: rgb(201 93 63 / 0.055);
+  --surface-3: rgb(201 93 63 / 0.1);
+  --chrome: rgb(255 249 242 / 0.82);
+  --ink: #2b2431;
+  --ink-2: #463a4c;
+  --muted: #675c6b;
+  --faint: #8f8293;
+  --line: rgb(164 128 110 / 0.22);
+  --line-strong: rgb(164 128 110 / 0.36);
+  --accent: #c95d3f;
+  --accent-ink: #9c4028;
+  --accent-soft: #f8dfd5;
+  --purple: #7457c8;
+  --teal: #008f9a;
+  --blue: #5f8fff;
+  --amber: #a06415;
+  --success: #16835f;
+  --success-soft: rgb(22 131 95 / 0.11);
+  --warning: #a06415;
+  --warning-soft: rgb(160 100 21 / 0.11);
+  --danger: #c43b4f;
+  --grad: linear-gradient(120deg, #c95d3f 0%, #7457c8 54%, #008f9a 100%);
+  --grad-btn: linear-gradient(135deg, #c95d3f 0%, #b55a88 55%, #7457c8 100%);
+  --grad-text: linear-gradient(100deg, #c95d3f 0%, #7457c8 52%, #008f9a 100%);
+  --glow: rgb(201 93 63 / 0.26);
+  --spot: rgb(201 93 63 / 0.09);
+  --shadow-sm: 0 1px 2px rgb(104 63 47 / 0.05), 0 4px 14px rgb(104 63 47 / 0.06);
+  --shadow: 0 1px 2px rgb(104 63 47 / 0.05), 0 12px 32px rgb(104 63 47 / 0.09);
+  --shadow-lg: 0 2px 6px rgb(104 63 47 / 0.06), 0 30px 70px rgb(104 63 47 / 0.14);
+  --hero-bg:
+    radial-gradient(ellipse 55% 90% at 100% 0%, #ffe0cf 0%, transparent 70%),
+    radial-gradient(ellipse 45% 80% at 0% 100%, #e9defc 0%, transparent 70%),
+    linear-gradient(122deg, #fff8f3, #fffdfb 52%, #f1fbfa);
+  --hero-line: rgb(201 93 63 / 0.22);
+  --hero-ink: #2b2431;
+  --hero-muted: #675c6b;
+  --art-a: #c95d3f;
+  --art-b: #7457c8;
+  --art-c: #008f9a;
+  --art-line: rgb(164 128 110 / 0.2);
+  --art-card: rgb(255 253 251 / 0.88);
+  --bd-a: #d86b4b;
+  --bd-b: #a46de4;
+  --bd-c: #36b7b0;
+  --bd-grid: rgb(90 123 200 / 0.1);
+  --bd-beam: #42bfc2;
+  --bd-beam-2: #7457c8;
+  --bd-vignette: rgb(46 32 48 / 0.06);
+  --particle-opacity: 0.45;
+  --aurora-opacity: 0.42;
+  --aurora-blend: multiply;
+  --tone-blue: #c95d3f;
+  --tone-purple: #7457c8;
+  --tone-teal: #008f9a;
+  --tone-orange: #d86b4b;
+}
+
+/* ---------- 星云 · 深色：深海星云 ---------- */
+:root[data-palette="nebula"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #071326;
+  --surface: rgb(14 32 56 / 0.78);
+  --surface-strong: rgb(19 44 76 / 0.92);
+  --surface-solid: #0e2038;
+  --surface-2: rgb(106 182 255 / 0.065);
+  --surface-3: rgb(106 182 255 / 0.115);
+  --chrome: rgb(7 17 34 / 0.74);
+  --ink: #f7f8ff;
+  --ink-2: #dce6f7;
+  --muted: #b9c8de;
+  --faint: #7f97b8;
+  --line: rgb(49 87 121 / 0.72);
+  --line-strong: rgb(71 123 178 / 0.75);
+  --accent: #6ab6ff;
+  --accent-ink: #9ad0ff;
+  --accent-soft: #163b66;
+  --purple: #b594ff;
+  --teal: #55e6d7;
+  --blue: #6ab6ff;
+  --amber: #ffd07c;
+  --success: #52d7ae;
+  --success-soft: rgb(82 215 174 / 0.12);
+  --warning: #ffd07c;
+  --warning-soft: rgb(255 208 124 / 0.12);
+  --danger: #ff8d9e;
+  --grad: linear-gradient(120deg, #6ab6ff 0%, #b594ff 52%, #55e6d7 100%);
+  --grad-btn: linear-gradient(135deg, #398fff 0%, #5b67e8 55%, #9c62e5 100%);
+  --grad-text: linear-gradient(100deg, #9ed2ff 0%, #c8b2ff 52%, #76f2e4 100%);
+  --glow: rgb(54 137 255 / 0.38);
+  --spot: rgb(106 182 255 / 0.13);
+  --shadow-sm: 0 1px 0 rgb(197 228 255 / 0.06) inset, 0 6px 18px rgb(2 7 19 / 0.4);
+  --shadow: 0 1px 0 rgb(197 228 255 / 0.08) inset, 0 16px 40px rgb(2 7 19 / 0.52);
+  --shadow-lg: 0 1px 0 rgb(197 228 255 / 0.1) inset, 0 30px 80px rgb(2 7 19 / 0.68);
+  --hero-bg:
+    radial-gradient(ellipse 60% 90% at 100% 0%, rgb(54 137 255 / 0.24), transparent 70%),
+    radial-gradient(ellipse 50% 80% at 0% 100%, rgb(171 120 255 / 0.22), transparent 70%),
+    linear-gradient(122deg, rgb(21 49 91 / 0.88), rgb(16 37 70 / 0.84) 52%, rgb(13 58 67 / 0.86));
+  --hero-line: rgb(71 123 178 / 0.68);
+  --hero-ink: #f7f8ff;
+  --hero-muted: #b9c8de;
+  --art-a: #6ab6ff;
+  --art-b: #b594ff;
+  --art-c: #55e6d7;
+  --art-line: rgb(106 182 255 / 0.2);
+  --art-card: rgb(14 32 56 / 0.84);
+  --bd-a: #3689ff;
+  --bd-b: #ab78ff;
+  --bd-c: #24d5c5;
+  --bd-grid: rgb(109 156 255 / 0.12);
+  --bd-beam: #6fe8ff;
+  --bd-beam-2: #ff9e78;
+  --bd-vignette: rgb(2 7 19 / 0.8);
+  --particle-opacity: 1;
+  --aurora-opacity: 0.52;
+  --aurora-blend: screen;
+  --tone-blue: #6ab6ff;
+  --tone-purple: #b594ff;
+  --tone-teal: #55e6d7;
+  --tone-orange: #ff9e78;
 }
 
 /* ==========================================================================
@@ -1127,7 +1256,7 @@ p {
   gap: 9px;
   align-items: center;
   height: 36px;
-  min-width: 230px;
+  min-width: 190px;
   color: var(--muted);
   background: var(--surface-2);
   border: 1px solid var(--line);
@@ -1158,7 +1287,7 @@ p {
 .theme-switch {
   position: relative;
   display: inline-grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
   align-items: center;
   height: 36px;
   padding: 3px;
@@ -1171,7 +1300,7 @@ p {
   top: 3px;
   bottom: 3px;
   left: 3px;
-  width: calc(50% - 3px);
+  width: calc((100% - 6px) / 4);
   border-radius: 7px;
   background: var(--surface-solid);
   border: 1px solid var(--line);
@@ -1179,8 +1308,17 @@ p {
   transition: transform 0.35s var(--ease);
   pointer-events: none;
 }
-.theme-switch.is-dark .theme-switch-thumb {
+.theme-switch.is-classic-light .theme-switch-thumb {
+  transform: translateX(0%);
+}
+.theme-switch.is-classic-dark .theme-switch-thumb {
   transform: translateX(100%);
+}
+.theme-switch.is-nebula-light .theme-switch-thumb {
+  transform: translateX(200%);
+}
+.theme-switch.is-nebula-dark .theme-switch-thumb {
+  transform: translateX(300%);
 }
 .theme-switch > button {
   position: relative;
@@ -1190,7 +1328,7 @@ p {
   justify-content: center;
   gap: 5px;
   height: 100%;
-  padding: 0 10px;
+  padding: 0 9px;
   border: 0;
   background: transparent;
   color: var(--muted);
@@ -1201,12 +1339,28 @@ p {
 .theme-switch > button:hover {
   color: var(--ink);
 }
-.theme-switch > button[aria-pressed="true"] {
+.theme-switch > button[aria-checked="true"] {
   color: var(--ink);
   font-weight: 600;
 }
-.theme-switch > button[aria-pressed="true"] .anticon {
-  color: var(--accent);
+.theme-switch .theme-icon {
+  opacity: 0.72;
+  transition: opacity 0.25s ease;
+}
+.theme-switch .theme-icon.is-classic-light {
+  color: #0f6e58;
+}
+.theme-switch .theme-icon.is-classic-dark {
+  color: #d9a44d;
+}
+.theme-switch .theme-icon.is-nebula-light {
+  color: #c95d3f;
+}
+.theme-switch .theme-icon.is-nebula-dark {
+  color: #6ab6ff;
+}
+.theme-switch > button[aria-checked="true"] .theme-icon {
+  opacity: 1;
 }
 .theme-switch em {
   font-style: normal;

@@ -31,10 +31,10 @@
   },
   {
     "id": "design-system",
-    "title": "双主题视觉系统与交互规范",
+    "title": "四主题视觉系统与交互规范",
     "category": "视觉规范",
     "track": "核心架构",
-    "summary": "说明「云母松烟」与「曜石流金」主题令牌、圆形扩散切换、动态背景与指针聚光实现。",
+    "summary": "说明「云母松烟 / 曜石流金 / 暖砂赤陶 / 深海星云」四主题单选切换、圆形扩散转场、动态背景与指针聚光实现。",
     "months": [
       1
     ],
@@ -56,8 +56,8 @@
       "del-ui"
     ],
     "collection": "架构与设计规范",
-    "sha256": "bb186de6bdaa008ba16919183eaa3cbf2940861034e72d9d1e29f9f1f5e01ea6",
-    "bytes": 828
+    "sha256": "059fd200e779cfeba1634c1f3a267294dc5551cfa6cc775f7231a38dcd8c0d5b",
+    "bytes": 1210
   },
   {
     "id": "milestone-plan",

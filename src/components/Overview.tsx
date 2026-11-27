@@ -65,8 +65,8 @@ export default function Overview({
             放进同一个高质感工作台。
           </h2>
           <p>
-            内置「云母松烟 / 曜石流金」双主题、WebGL/Canvas 交互式点阵地形、指针聚光卡片、
-            7 章现场演示模式与 SQLite 本地归档能力。
+            内置「松烟（云母松烟）/ 流金（曜石流金）/ 暖砂（暖砂赤陶）/ 星云（深海星云）」四主题单选切换、
+            WebGL/Canvas 交互式点阵地形、指针聚光卡片、7 章现场演示模式与 SQLite 本地归档能力。
           </p>
           <div className="banner-actions">
             <button onClick={startPresentation}>

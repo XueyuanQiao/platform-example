@@ -1,5 +1,5 @@
 import ParticleField from "./ParticleField";
-import type { ThemeMode } from "../theme";
+import type { ThemeMode, ThemePalette } from "../theme";
 
 const curves = [
   "M-120 560 C 260 500, 640 340, 1080 250 S 1460 155, 1720 120",
@@ -8,7 +8,13 @@ const curves = [
 ];
 
 /** 全局动态背景：极光 + 流动网格 + 流光曲线 + 点阵曲面 + 垂直光束。 */
-export default function TechBackdrop({ theme }: { theme: ThemeMode }) {
+export default function TechBackdrop({
+  theme,
+  palette,
+}: {
+  theme: ThemeMode;
+  palette: ThemePalette;
+}) {
   return (
     <div className="tech-backdrop" aria-hidden="true">
       <div className="tech-aurora is-a" />
@@ -34,7 +40,7 @@ export default function TechBackdrop({ theme }: { theme: ThemeMode }) {
           </g>
         ))}
       </svg>
-      <ParticleField theme={theme} />
+      <ParticleField theme={theme} palette={palette} />
       <div className="tech-vlines">
         <span className="tech-vline v1"><i className="tech-beam" /></span>
         <span className="tech-vline v2"><i className="tech-beam" /></span>
