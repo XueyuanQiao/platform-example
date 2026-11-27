@@ -1,0 +1,12 @@
+services:
+  platform:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PLATFORM_BIND_HOST:-127.0.0.1}:${PLATFORM_PORT:-8100}:8100"
+    environment:
+      PLATFORM_STORAGE_DIR: /data
+    volumes:
+      - platform-data:/data
+volumes:
+  platform-data:

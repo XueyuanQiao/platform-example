@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PLATFORM">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5b567" />
+      <stop offset="0.52" stop-color="#df8568" />
+      <stop offset="1" stop-color="#46c9a2" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.3" stop-color="#fff" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.45" />
+      <stop offset="0.7" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#brand)" />
+  <rect width="64" height="64" rx="16" fill="url(#shine)" opacity="0.35" />
+  <g fill="#fff">
+    <rect x="14" y="35" width="8" height="17" rx="3" opacity="0.78" />
+    <rect x="28" y="26" width="8" height="26" rx="3" opacity="0.9" />
+    <rect x="42" y="15" width="8" height="37" rx="3" />
+  </g>
+</svg>

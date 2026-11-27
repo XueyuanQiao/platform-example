@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0c0d10" />
+    <script>
+      try {
+        var t = localStorage.getItem("platform-example.theme");
+        var mode = t === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = mode;
+        document
+          .querySelector('meta[name="theme-color"]')
+          ?.setAttribute("content", mode === "light" ? "#f2f5f3" : "#0c0d10");
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <meta
+      name="description"
+      content="Platform Portal Template：双主题、动态背景与里程碑交互展示门户模板。"
+    />
+    <title>PLATFORM · 工程门户与里程碑模板</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

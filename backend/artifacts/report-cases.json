@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-01-30T10:00:00Z",
+  "status_counts": {
+    "通过": 5,
+    "待观察": 1
+  },
+  "cases": [
+    {
+      "id": "CASE-001",
+      "title": "双主题切换与圆形扩散动画渲染",
+      "status": "通过",
+      "module": "ThemeProvider",
+      "priority": "P0",
+      "pre": "浏览器支持 CSS custom properties 与 View Transitions API",
+      "steps": "点击顶栏主题开关，观察根元素 data-theme 与背景画布调色板变化",
+      "expected": "颜色令牌无闪烁切换，ParticleField 同步更新调色板",
+      "result": "切换耗时约 720ms，浅色/深色对比度均正常",
+      "verification_method": "自动化样式构建 + 手工视觉核对",
+      "execution_time": "2026-01-30 09:30:00",
+      "evidence": [
+        "evidence/preview-card.png"
+      ]
+    },
+    {
+      "id": "CASE-002",
+      "title": "全局指针聚光与入场编排动画",
+      "status": "通过",
+      "module": "TechBackdrop / CSS",
+      "priority": "P1",
+      "pre": "系统未开启 prefers-reduced-motion",
+      "steps": "移动指针经过 stat-item 与 roadmap-card",
+      "expected": "--mx/--my 实时更新并显示柔光光斑",
+      "result": "跟随平滑，无布局抖动",
+      "verification_method": "交互回归验证",
+      "execution_time": "2026-01-30 09:35:00",
+      "evidence": [
+        "evidence/preview-card.png"
+      ]
+    },
+    {
+      "id": "CASE-003",
+      "title": "Hash 路由与滚动/折叠状态回溯",
+      "status": "通过",
+      "module": "usePageNavigation",
+      "priority": "P0",
+      "pre": "在页面中展开 <details> 并向下滚动",
+      "steps": "切换至其他路由后点击浏览器后退或顶栏返回按钮",
+      "expected": "恢复原路由、筛选 Tab、滚动条位置及折叠状态",
+      "result": "状态完整恢复",
+      "verification_method": "前端状态快照测试",
+      "execution_time": "2026-01-30 09:40:00",
+      "evidence": [
+        "evidence/sample-pass.ts"
+      ]
+    },
+    {
+      "id": "CASE-004",
+      "title": "本地材料新增与附件安全下载隔离",
+      "status": "通过",
+      "module": "FastAPI Materials",
+      "priority": "P0",
+      "pre": "后端运行正常，存储目录可写",
+      "steps": "上传示例 HTML 附件并通过 /api/material-files/{id} 获取",
+      "expected": "返回 Content-Disposition: attachment 且含 X-Content-Type-Options: nosniff",
+      "result": "满足同源安全隔离要求",
+      "verification_method": "unittest API 集成测试",
+      "execution_time": "2026-01-30 09:45:00",
+      "evidence": [
+        "evidence/sample-pass.ts"
+      ]
+    },
+    {
+      "id": "CASE-005",
+      "title": "演示模式全屏与键盘方向键翻页",
+      "status": "通过",
+      "module": "PresentationMode",
+      "priority": "P1",
+      "pre": "点击顶栏演示按钮进入 7 章演示模式",
+      "steps": "依次按下 ArrowRight、专注模式按钮及 Esc",
+      "expected": "章节与进度条平滑切换，Esc 退出回到原页面",
+      "result": "按键响应与焦点管理符合预期",
+      "verification_method": "键盘可达性核对",
+      "execution_time": "2026-01-30 09:50:00",
+      "evidence": [
+        "evidence/preview-card.png"
+      ]
+    },
+    {
+      "id": "CASE-006",
+      "title": "低动态效果模式（prefers-reduced-motion）降级",
+      "status": "待观察",
+      "module": "ParticleField",
+      "priority": "P2",
+      "pre": "操作系统开启减少动态效果",
+      "steps": "刷新页面并观察背景 Canvas",
+      "expected": "仅绘制首帧静态点阵，停止连续动画循环",
+      "result": "静态绘制正常，需在更多浏览器内核补充回归",
+      "verification_method": "无障碍兼容检查",
+      "execution_time": "2026-01-30 09:55:00",
+      "evidence": [
+        "evidence/preview-card.png"
+      ]
+    }
+  ]
+}

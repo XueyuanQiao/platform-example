@@ -1,0 +1,307 @@
+{
+  "asOf": "2026-01-30 18:00",
+  "statusUpdatedAt": "2026-01-30 18:00",
+  "reportAsOf": "2026-01-30",
+  "supportingEvidenceAsOf": "2026-01-30",
+  "currentMonth": 2,
+  "standardArtifactId": "design-system",
+  "planArtifactId": "milestone-plan",
+  "groups": [
+    {
+      "id": "architecture",
+      "name": "核心架构与规范",
+      "sections": [
+        {
+          "id": "arch-base",
+          "name": "前端框架与视觉系统",
+          "items": [
+            {
+              "id": "ARCH-01",
+              "number": 1,
+              "plannedMonth": 1,
+              "requirement": "建立浅色/深色双主题令牌体系，支持无闪烁首屏加载与圆形扩散切换。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "已完成两套 CSS Token 与 View Transitions 扩散切换。",
+              "evidence": [
+                {
+                  "id": "design-system",
+                  "label": "双主题视觉规范"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成双主题令牌与 ThemeSwitch 组件",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "浅色与深色模式均已通过构建与对比度检查。"
+                }
+              }
+            },
+            {
+              "id": "ARCH-02",
+              "number": 2,
+              "plannedMonth": 1,
+              "requirement": "实现动态背景画布、卡片指针聚光与状态保持路由。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "已实现 ParticleField 点阵波浪、卡片聚光及 Hash 状态恢复。",
+              "evidence": [
+                {
+                  "id": "arch-overview",
+                  "label": "门户技术架构说明"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成动态背景与导航状态保持",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "支持前进/后退恢复滚动位置与折叠状态。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "name": "流水线与自动化",
+      "sections": [
+        {
+          "id": "pipe-core",
+          "name": "全链路编排与回执回收",
+          "items": [
+            {
+              "id": "PIPE-01",
+              "number": 1,
+              "plannedMonth": 1,
+              "requirement": "完成 6 节点链路步进展示与结构化运行回执查看器。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "已提供 suite / pipeline / sandbox 三类回执视图。",
+              "evidence": [
+                {
+                  "id": "run-pipeline",
+                  "label": "端到端流水线回执"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "打通基准节点串联与回执展示",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "链路视图与 JSON 原始摘录弹窗均可用。"
+                }
+              }
+            },
+            {
+              "id": "PIPE-02",
+              "number": 2,
+              "plannedMonth": 2,
+              "requirement": "扩展多环境门禁状态校验与持续发布流水示例。",
+              "completed": false,
+              "status": "in_progress",
+              "conclusion": "第二阶段进行中，已预设状态模型与跟进计划。",
+              "evidence": [
+                {
+                  "id": "milestone-plan",
+                  "label": "三阶段路线图"
+                }
+              ],
+              "stages": {
+                "2": {
+                  "requirement": "接入真实或模拟发布流水三态验证",
+                  "completed": false,
+                  "status": "in_progress",
+                  "conclusion": "待按第二阶段排期补充运行回执。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "平台治理与门禁",
+      "sections": [
+        {
+          "id": "gov-rules",
+          "name": "规则检查与隔离验证",
+          "items": [
+            {
+              "id": "GOV-01",
+              "number": 1,
+              "plannedMonth": 1,
+              "requirement": "实现沙盒多轮对照演练及受控故障保留机制。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "已通过 9 轮示例演练数据结构校验，残留数为 0。",
+              "evidence": [
+                {
+                  "id": "run-sandbox",
+                  "label": "沙盒演练回执"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成基线/隔离/故障三组演练视图",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "故障场景按预期保留退出码 1，不混入正常统计。"
+                }
+              }
+            },
+            {
+              "id": "GOV-02",
+              "number": 2,
+              "plannedMonth": 2,
+              "requirement": "完善人工复核流程与准入规则扩展样例。",
+              "completed": false,
+              "status": "in_progress",
+              "conclusion": "模板已内置规则标签与三态切换演示。",
+              "evidence": [
+                {
+                  "id": "sample-pass",
+                  "label": "示例配置片段"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "形成基础准入展示与样例切换",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "已完成首阶段演示能力。"
+                },
+                "2": {
+                  "requirement": "补充跨团队规则评审记录",
+                  "completed": false,
+                  "status": "in_progress",
+                  "conclusion": "按第二阶段计划推进。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "质量验证与度量",
+      "sections": [
+        {
+          "id": "obs-report",
+          "name": "报告浏览器与用例追踪",
+          "items": [
+            {
+              "id": "OBS-01",
+              "number": 1,
+              "plannedMonth": 1,
+              "requirement": "提供支持状态筛选、关键词检索与详情抽屉的报告浏览器。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "ReportExplorer 已内置指标联动筛选与用例抽屉。",
+              "evidence": [
+                {
+                  "id": "verification-report",
+                  "label": "自检报告示例"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成 ReportExplorer 与富文本目录组件",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "支持 Markdown、Mermaid 图表与附件预览。"
+                }
+              }
+            },
+            {
+              "id": "OBS-02",
+              "number": 2,
+              "plannedMonth": 3,
+              "requirement": "沉淀长期运行度量基线与多阶段对比视图。",
+              "completed": false,
+              "status": "not_started",
+              "conclusion": "保留在第三阶段规划中。",
+              "evidence": [
+                {
+                  "id": "milestone-plan",
+                  "label": "三阶段路线图"
+                }
+              ],
+              "stages": {
+                "3": {
+                  "requirement": "输出阶段度量复盘",
+                  "completed": false,
+                  "status": "not_started",
+                  "conclusion": "待第三阶段启动后补充。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collaboration",
+      "name": "团队协作与交付",
+      "sections": [
+        {
+          "id": "col-archive",
+          "name": "持续归档与现场演示",
+          "items": [
+            {
+              "id": "COL-01",
+              "number": 1,
+              "plannedMonth": 1,
+              "requirement": "支持本地材料库增量归档、附件安全下载及备份导出脚本。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "SQLite 持久化与 ZIP SHA-256 备份恢复已通过测试。",
+              "evidence": [
+                {
+                  "id": "arch-overview",
+                  "label": "门户技术架构说明"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成材料库 CRUD 与传输脚本",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "支持 20 MB 内附件与路径遍历防护。"
+                }
+              }
+            },
+            {
+              "id": "COL-02",
+              "number": 2,
+              "plannedMonth": 1,
+              "requirement": "提供七章现场汇报演示模式、专注视图与全局搜索快捷键。",
+              "completed": true,
+              "status": "completed",
+              "conclusion": "支持 Cmd/Ctrl+K 搜索、方向键翻页与 Esc 退出。",
+              "evidence": [
+                {
+                  "id": "design-system",
+                  "label": "双主题视觉规范"
+                }
+              ],
+              "stages": {
+                "1": {
+                  "requirement": "完成演示模式与键盘交互",
+                  "completed": true,
+                  "status": "completed",
+                  "conclusion": "桌面与窄屏均已适配。"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "standardArtifactId": "design-system",
+  "planArtifactId": "milestone-plan",
+  "asOf": "2026-01-30 18:00",
+  "statusUpdatedAt": "2026-01-30 18:00",
+  "mainGoals": [
+    {
+      "id": "architecture",
+      "criterion": "主线 01 · 技术架构与视觉底座",
+      "title": "可复用的前后端门户模板",
+      "status": "第一阶段已完成",
+      "expected": "沉淀双主题设计令牌、动态背景、状态保持导航与本地材料库。",
+      "work": "抽离通用视觉系统、React 组件外壳与 FastAPI 校验存储接口，移除特定业务耦合。",
+      "progress": "已完成全量 UI 组件化封装与热更新服务管理脚本。",
+      "value": "新项目可直接基于本模板快速搭建数据看板、交付门户或文档中心。",
+      "boundary": "示例数据均为静态脱敏快照，业务数据源需在二次开发时按需接入。",
+      "evidence": [
+        {
+          "id": "arch-overview",
+          "label": "门户技术架构说明"
+        },
+        {
+          "id": "design-system",
+          "label": "双主题视觉规范"
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "criterion": "主线 02 · 交互工作区与演示流",
+      "title": "全链路展示与结构化阅读体验",
+      "status": "持续演进中",
+      "expected": "覆盖里程碑核对、执行回执查看、富文本阅读与现场演示。",
+      "work": "内置 6 节点链路步进器、ReportExplorer 报告浏览器与 7 章演示模式。",
+      "progress": "第一阶段核心能力已完备，第二阶段持续补充流水线与协作样例。",
+      "value": "阅读、检索、核对与汇报在同一工作台内闭环完成。",
+      "boundary": "不直接触发外部 CI 或修改第三方系统，所有回执均为只读快照展示。",
+      "evidence": [
+        {
+          "id": "run-pipeline",
+          "label": "端到端流水线回执"
+        },
+        {
+          "id": "verification-report",
+          "label": "模板自检报告"
+        }
+      ]
+    }
+  ],
+  "supportingCriteria": [
+    {
+      "id": "cap-eng",
+      "criterion": "工程架构与扩展性",
+      "standard": "类型安全、模块化样式令牌、安全文件校验与容器化脚本齐全。",
+      "observation": "启用 TypeScript strict 模式，前后端均配备自动化单测与健康检查。",
+      "boundary": "生产环境建议前置反向代理并按需配置鉴权层。",
+      "status": "已建立基线",
+      "evidence": [
+        {
+          "id": "arch-overview",
+          "label": "技术架构说明"
+        }
+      ]
+    },
+    {
+      "id": "cap-ux",
+      "criterion": "交互细节与无障碍支持",
+      "standard": "响应式布局、键盘导航、减少动态效果降级与状态恢复。",
+      "observation": "支持桌面端与移动端抽屉适配，支持 Cmd+K 与方向键控制。",
+      "boundary": "复杂图表的移动端浏览体验仍可在具体业务中进一步定制。",
+      "status": "已建立基线",
+      "evidence": [
+        {
+          "id": "design-system",
+          "label": "双主题视觉规范"
+        }
+      ]
+    },
+    {
+      "id": "cap-ops",
+      "criterion": "交付规范与可维护性",
+      "standard": "一键初始化、后台进程托管、日志轮转与数据备份恢复。",
+      "observation": "提供 setup.sh、start.sh、Dockerfile 与 materials_transfer.py。",
+      "boundary": "多实例高可用部署需将本地 SQLite 替换为集中式数据库。",
+      "status": "模板完备",
+      "evidence": [
+        {
+          "id": "milestone-plan",
+          "label": "三阶段路线图"
+        }
+      ]
+    }
+  ]
+}

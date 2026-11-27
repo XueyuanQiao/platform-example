@@ -1,0 +1,85 @@
+{
+  "recorded_at": "2026-01-30T09:15:00Z",
+  "work_item": "PLAT-101",
+  "scope": {
+    "revision": 12
+  },
+  "pipeline_duration_seconds": 42.6,
+  "cache_keys_created": 3,
+  "cache_residual_keys": 0,
+  "run": {
+    "id": "run-20260130-12",
+    "commit": "a1b2c3d4e",
+    "environment": "staging-example",
+    "status": "succeeded",
+    "summary": {
+      "passed": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "notExecuted": 0
+    },
+    "gate": {
+      "status": "passed",
+      "reason": "示例模板流水线门禁规则全部满足，可追溯至对应版本快照。"
+    },
+    "caseResults": [
+      {
+        "caseId": "NODE-01",
+        "status": "passed"
+      },
+      {
+        "caseId": "NODE-02",
+        "status": "passed"
+      },
+      {
+        "caseId": "NODE-03",
+        "status": "passed"
+      }
+    ]
+  },
+  "business_observations": [
+    {
+      "caseId": "NODE-01",
+      "observations": [
+        {
+          "path": "/api/health",
+          "http": 200,
+          "ret": 0
+        }
+      ],
+      "readback": {
+        "residual_keys": [],
+        "source_session_unchanged": true
+      }
+    },
+    {
+      "caseId": "NODE-02",
+      "observations": [
+        {
+          "path": "/api/showcase",
+          "http": 200,
+          "ret": 0
+        }
+      ],
+      "readback": {
+        "residual_keys": [],
+        "source_session_unchanged": true
+      }
+    },
+    {
+      "caseId": "NODE-03",
+      "observations": [
+        {
+          "path": "/api/artifacts",
+          "http": 200,
+          "ret": 0
+        }
+      ],
+      "readback": {
+        "residual_keys": [],
+        "source_session_unchanged": true
+      }
+    }
+  ]
+}

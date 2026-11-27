@@ -1,0 +1,297 @@
+[
+  {
+    "id": "arch-overview",
+    "title": "门户技术架构与前后端协同",
+    "category": "架构设计",
+    "track": "核心架构",
+    "summary": "介绍 React + Ant Design + FastAPI 同源热更新架构、状态回溯与容器化部署方式。",
+    "months": [
+      1
+    ],
+    "week": 1,
+    "status": "核心文档",
+    "kind": "markdown",
+    "file": "artifacts/arch-overview.md",
+    "sourceId": "arch",
+    "sourceUrl": "https://example.com/artifacts/arch-overview",
+    "sourceRevision": "v1.0.0-template",
+    "sourceRepository": "platform-example",
+    "sourcePath": "docs/arch-overview.md",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "regression",
+      "pipeline"
+    ],
+    "deliverableIds": [
+      "del-arch"
+    ],
+    "collection": "架构与设计规范",
+    "sha256": "834c0b82d3d54ef7615341ecbc81935e58d40c799090bd47a20a6009083944dd",
+    "bytes": 1052
+  },
+  {
+    "id": "design-system",
+    "title": "双主题视觉系统与交互规范",
+    "category": "视觉规范",
+    "track": "核心架构",
+    "summary": "说明「云母松烟」与「曜石流金」主题令牌、圆形扩散切换、动态背景与指针聚光实现。",
+    "months": [
+      1
+    ],
+    "week": 2,
+    "status": "核心文档",
+    "kind": "markdown",
+    "file": "artifacts/design-system.md",
+    "sourceId": "design",
+    "sourceUrl": "https://example.com/artifacts/design-system",
+    "sourceRevision": "v1.0.0-template",
+    "sourceRepository": "platform-example",
+    "sourcePath": "docs/design-system.md",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "query",
+      "login"
+    ],
+    "deliverableIds": [
+      "del-ui"
+    ],
+    "collection": "架构与设计规范",
+    "sha256": "bb186de6bdaa008ba16919183eaa3cbf2940861034e72d9d1e29f9f1f5e01ea6",
+    "bytes": 828
+  },
+  {
+    "id": "milestone-plan",
+    "title": "三阶段路线图与 12 周迭代模板",
+    "category": "阶段规划",
+    "track": "阶段复盘",
+    "summary": "展示三阶段 12 周里程碑结构，演示长文档分章导航与目录跳转功能。",
+    "months": [
+      1,
+      2,
+      3
+    ],
+    "week": null,
+    "status": "路线规划",
+    "kind": "markdown",
+    "file": "artifacts/milestone-plan.md",
+    "sourceId": "plan",
+    "sourceUrl": "https://example.com/artifacts/milestone-plan",
+    "sourceRevision": "v1.0.0-template",
+    "sourceRepository": "platform-example",
+    "sourcePath": "docs/milestone-plan.md",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "review"
+    ],
+    "deliverableIds": [
+      "del-plan"
+    ],
+    "collection": "阶段总结与规划",
+    "sha256": "d6448965f4a6a6a2463fd74e24d3b81cc6638cafd40413a763c64bb92c68bcb3",
+    "bytes": 662
+  },
+  {
+    "id": "verification-report",
+    "title": "模板功能与交互自检报告",
+    "category": "质量报告",
+    "track": "质量验证",
+    "summary": "结构化测试报告示例：包含指标汇总、状态筛选表格与逐条详情抽屉。",
+    "months": [
+      1,
+      2
+    ],
+    "week": 4,
+    "status": "已验证",
+    "kind": "markdown",
+    "file": "artifacts/verification-report.md",
+    "reportDataFile": "artifacts/report-cases.json",
+    "reportAssets": {
+      "evidence/preview-card.png": "preview-card",
+      "evidence/sample-pass.ts": "sample-pass"
+    },
+    "sourceId": "report",
+    "sourceUrl": "https://example.com/artifacts/verification-report",
+    "sourceRevision": "v1.0.0-template",
+    "sourceRepository": "platform-example",
+    "sourcePath": "reports/verification-report.md",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "metrics",
+      "ai"
+    ],
+    "deliverableIds": [
+      "del-report"
+    ],
+    "collection": "质量报告与验证",
+    "sha256": "c06fbbd4a7dd815af721e7475b305e6b6bf4aeedd50df5ca9b0d0a8991bb1fe7",
+    "bytes": 545,
+    "reportDataSha256": "b1ffc5cd2e60ffdb4bd2fd580bf61454bb0db61ecd1680f692b1ddf82fb0234e"
+  },
+  {
+    "id": "run-suite",
+    "title": "基准套件执行回执 · Build #12",
+    "category": "执行回执",
+    "track": "研发效能",
+    "summary": "结构化 suite 执行回执示例，支持用例搜索与阶段耗时下钻。",
+    "months": [
+      1
+    ],
+    "week": 3,
+    "status": "已归档",
+    "kind": "json",
+    "file": "artifacts/run-suite.json",
+    "executionView": "suite",
+    "executionTitle": "基准回归套件 · 120 项通过",
+    "relatedArtifactIds": [
+      "arch-overview",
+      "run-pipeline"
+    ],
+    "externalLinks": [
+      {
+        "label": "示例 CI 任务面板",
+        "url": "https://example.com/ci/suite/12"
+      }
+    ],
+    "sourceId": "suite",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "regression",
+      "query"
+    ],
+    "deliverableIds": [
+      "del-suite"
+    ],
+    "collection": "运行回执与样本",
+    "sha256": "cb89ae067088bc0ea57e05ff3bdb52347f5b4dcbdbbc21ef1104e96733e8c0d8",
+    "bytes": 1791
+  },
+  {
+    "id": "run-pipeline",
+    "title": "端到端流水线回执 · Run #12",
+    "category": "执行回执",
+    "track": "研发效能",
+    "summary": "端到端链路运行回执示例，展示门禁判定、节点状态与缓存回读。",
+    "months": [
+      1,
+      2
+    ],
+    "week": 4,
+    "status": "已归档",
+    "kind": "json",
+    "file": "artifacts/run-pipeline.json",
+    "executionView": "pipeline",
+    "executionTitle": "端到端流水线 · Run #12",
+    "relatedArtifactIds": [
+      "arch-overview",
+      "run-suite"
+    ],
+    "externalLinks": [
+      {
+        "label": "示例流水线详情",
+        "url": "https://example.com/ci/pipeline/12"
+      }
+    ],
+    "sourceId": "pipeline",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "pipeline",
+      "assets"
+    ],
+    "deliverableIds": [
+      "del-pipeline"
+    ],
+    "collection": "运行回执与样本",
+    "sha256": "7d675f823b6e96e705e19aff4a5c4d36ac44609b0c64aeab94837a41b2851cca",
+    "bytes": 1688
+  },
+  {
+    "id": "run-sandbox",
+    "title": "沙盒多轮演练回执 · 9 轮对照",
+    "category": "执行回执",
+    "track": "平台治理",
+    "summary": "包含基线 3 轮、隔离 3 轮与受控故障 3 轮的逐轮清理与回读记录。",
+    "months": [
+      1
+    ],
+    "week": 3,
+    "status": "已归档",
+    "kind": "json",
+    "file": "artifacts/run-sandbox.json",
+    "executionView": "sandbox",
+    "executionTitle": "沙盒隔离与清理演练 · 9 轮",
+    "relatedArtifactIds": [
+      "design-system",
+      "sample-pass"
+    ],
+    "externalLinks": [
+      {
+        "label": "示例沙盒任务",
+        "url": "https://example.com/ci/sandbox/1"
+      }
+    ],
+    "sourceId": "sandbox",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "sandbox",
+      "fault"
+    ],
+    "deliverableIds": [
+      "del-sandbox"
+    ],
+    "collection": "运行回执与样本",
+    "sha256": "c564bcf2601e92625f9624c13294720c842e4c1ffa9cda8ced5f8eddd2a3e0d9",
+    "bytes": 4177
+  },
+  {
+    "id": "sample-pass",
+    "title": "示例门户配置片段（TypeScript）",
+    "category": "代码样例",
+    "track": "平台治理",
+    "summary": "只读代码片段展示示例，支持站内高亮预格式化阅读与下载。",
+    "months": [
+      1,
+      2
+    ],
+    "week": 2,
+    "status": "样例文件",
+    "kind": "code",
+    "file": "artifacts/sample-pass.ts",
+    "sourceId": "config",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "admission"
+    ],
+    "deliverableIds": [
+      "del-config"
+    ],
+    "collection": "运行回执与样本",
+    "sha256": "d91f55dc6efcb507e7acf80fc5cd0711ef01c661cd2485bcea3c0e64c3270bbc",
+    "bytes": 299
+  },
+  {
+    "id": "preview-card",
+    "title": "视觉令牌渐变预览图",
+    "category": "图片附件",
+    "track": "核心架构",
+    "summary": "合成 PNG 图片附件示例，用于演示抽屉内图片预览与缩放。",
+    "months": [
+      1
+    ],
+    "week": 2,
+    "status": "附件",
+    "kind": "image",
+    "file": "artifacts/preview-card.png",
+    "mediaType": "image/png",
+    "originalName": "preview-card.png",
+    "sourceId": "design",
+    "snapshotDate": "2026-01-30",
+    "evidenceIds": [
+      "login"
+    ],
+    "deliverableIds": [],
+    "libraryHidden": false,
+    "collection": "运行回执与样本",
+    "sha256": "34c0a274d30dceb3e720796f65b066dcdd02e3c650a5fbc9aa585a90768a0ccf",
+    "bytes": 58333
+  }
+]

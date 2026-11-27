@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+tmp/
+.DS_Store
+*.log
+logs/
+/runtime/
+backend/storage/
+/output/

@@ -1,0 +1,84 @@
+{
+  "code_version": "v1.0.0-template",
+  "started_at": "2026-01-30T08:00:00Z",
+  "environment": "local-sandbox",
+  "exit_code": 0,
+  "collection": {
+    "selected": 120,
+    "complete": true
+  },
+  "execution": {
+    "passed": 120,
+    "failed": 0,
+    "skipped": 0,
+    "not_run": 0
+  },
+  "cases": [
+    {
+      "nodeid": "tests/ui/theme_transition.spec",
+      "instance_id": "suite-01",
+      "outcome": "passed",
+      "phases": [
+        {
+          "phase": "setup",
+          "outcome": "passed",
+          "duration_seconds": 0.12
+        },
+        {
+          "phase": "call",
+          "outcome": "passed",
+          "duration_seconds": 0.45
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration_seconds": 0.08
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/ui/backdrop_canvas.spec",
+      "instance_id": "suite-02",
+      "outcome": "passed",
+      "phases": [
+        {
+          "phase": "setup",
+          "outcome": "passed",
+          "duration_seconds": 0.1
+        },
+        {
+          "phase": "call",
+          "outcome": "passed",
+          "duration_seconds": 0.38
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration_seconds": 0.06
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/api/materials_storage.spec",
+      "instance_id": "suite-03",
+      "outcome": "passed",
+      "phases": [
+        {
+          "phase": "setup",
+          "outcome": "passed",
+          "duration_seconds": 0.15
+        },
+        {
+          "phase": "call",
+          "outcome": "passed",
+          "duration_seconds": 0.52
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration_seconds": 0.09
+        }
+      ]
+    }
+  ]
+}

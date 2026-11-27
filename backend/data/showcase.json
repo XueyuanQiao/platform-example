@@ -1,0 +1,1224 @@
+{
+  "meta": {
+    "name": "Platform Studio",
+    "role": "Portal Template",
+    "period": "Q1 · 90 Days Template",
+    "asOf": "2026-01-30 18:00",
+    "sourceReportDate": "2026-01-30"
+  },
+  "materialArchive": {
+    "topLevelFiles": 9,
+    "markdownFiles": 4,
+    "zipFiles": 0,
+    "importedFiles": 2,
+    "documentCount": 4,
+    "imageCount": 1,
+    "attachmentCount": 2,
+    "sourceIds": {
+      "alignment": "arch-overview",
+      "phase": "milestone-plan",
+      "week2": "design-system",
+      "week3": "run-suite"
+    },
+    "fullReportId": "verification-report",
+    "latestReportId": "verification-report",
+    "summaryHtmlId": "arch-overview",
+    "summaryPdfId": "milestone-plan"
+  },
+  "projectContext": {
+    "positioning": "面向工程团队的可复用门户模板：以结构化数据驱动阶段看板、多维验证证据展示与知识沉淀，保持轻量部署与高交互质感。",
+    "problems": [
+      {
+        "title": "汇报与过程割裂",
+        "description": "静态 PPT 难以承载可追溯的运行日志、图表与长文档目录，本模板在同一界面打通总览与原始证据。"
+      },
+      {
+        "title": "多维状态难对齐",
+        "description": "通过可折叠的验收依据清单与阶段映射，清晰区分已完成项、进行中项与后续计划。"
+      },
+      {
+        "title": "视觉与交互同质化",
+        "description": "内置双主题令牌、Canvas 3D 点阵地形与指针聚光，开箱即具备现代工程产品质感。"
+      }
+    ],
+    "reuse": [
+      {
+        "system": "前端交互壳",
+        "role": "侧栏导航、Cmd+K 全局搜索、演示模式与 Hash 状态快照恢复"
+      },
+      {
+        "system": "视觉令牌系统",
+        "role": "「云母松烟」浅色与「曜石流金」深色令牌，支持 View Transition 切换"
+      },
+      {
+        "system": "FastAPI 存储服务",
+        "role": "只读产物 SHA-256 校验、Markdown 链接重写与 SQLite 材料增量归档"
+      }
+    ],
+    "decision": "模板默认采用本地 JSON + SQLite 零外部依赖方案，便于本地演示与容器一键启动；接入实际业务时仅需替换 /api/showcase 数据源。"
+  },
+  "sources": [
+    {
+      "id": "arch",
+      "title": "门户技术架构与前后端协同",
+      "url": "https://example.com/artifacts/arch-overview",
+      "kind": "Markdown",
+      "note": "系统分层、热更新机制与部署结构",
+      "artifactId": "arch-overview"
+    },
+    {
+      "id": "design",
+      "title": "双主题视觉系统与交互规范",
+      "url": "https://example.com/artifacts/design-system",
+      "kind": "Markdown",
+      "note": "双主题令牌、动效编排与背景原理",
+      "artifactId": "design-system"
+    },
+    {
+      "id": "plan",
+      "title": "三阶段路线图与 12 周迭代模板",
+      "url": "https://example.com/artifacts/milestone-plan",
+      "kind": "Markdown",
+      "note": "三阶段里程碑与 12 周计划基线",
+      "artifactId": "milestone-plan"
+    },
+    {
+      "id": "report",
+      "title": "模板功能与交互自检报告",
+      "url": "https://example.com/artifacts/verification-report",
+      "kind": "Report",
+      "note": "结构化用例明细与报告浏览器示例",
+      "artifactId": "verification-report"
+    },
+    {
+      "id": "suite",
+      "title": "基准套件执行回执 · Build #12",
+      "url": "https://example.com/artifacts/run-suite",
+      "kind": "JSON",
+      "note": "120 项示例套件阶段耗时回执",
+      "artifactId": "run-suite"
+    },
+    {
+      "id": "pipeline",
+      "title": "端到端流水线回执 · Run #12",
+      "url": "https://example.com/artifacts/run-pipeline",
+      "kind": "JSON",
+      "note": "全链路节点状态与门禁判定示例",
+      "artifactId": "run-pipeline"
+    },
+    {
+      "id": "sandbox",
+      "title": "沙盒多轮演练回执 · 9 轮对照",
+      "url": "https://example.com/artifacts/run-sandbox",
+      "kind": "JSON",
+      "note": "隔离、基线与故障演练回读数据",
+      "artifactId": "run-sandbox"
+    },
+    {
+      "id": "config",
+      "title": "示例门户配置片段（TypeScript）",
+      "url": "https://example.com/artifacts/sample-pass",
+      "kind": "Code",
+      "note": "前端配置接口类型示例",
+      "artifactId": "sample-pass"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "regression",
+      "title": "基准套件回归 · 120 项通过",
+      "category": "核心架构",
+      "status": "已验证",
+      "summary": "模板基础组件、主题切换与 API 契约的基准回归结果。",
+      "details": [
+        "覆盖主题系统、导航状态恢复与构建校验共 120 项用例。",
+        "支持在站内直接展开每条用例的 setup / call / teardown 阶段耗时。",
+        "所有数据均为模板自带脱敏示例，可直接替换为真实 CI 回执。"
+      ],
+      "sourceId": "suite",
+      "version": "v1.0.0-template",
+      "build": "Build #12",
+      "metrics": [
+        "120 / 120 通过",
+        "构建 14.2 秒",
+        "残留 0"
+      ],
+      "artifactIds": [
+        "run-suite",
+        "arch-overview"
+      ]
+    },
+    {
+      "id": "query",
+      "title": "双模式对照验证 · 9 / 9 通过",
+      "category": "核心架构",
+      "status": "已验证",
+      "summary": "对比隔离关闭与隔离开启两组环境下的资源创建与回读一致性。",
+      "details": [
+        "两组分别运行 3 轮对照，核心功能通过率均为 100%。",
+        "开启隔离后所有临时资源均有明确归属与自动清理记录。"
+      ],
+      "sourceId": "design",
+      "version": "v1.0.0-template",
+      "build": "Run #09",
+      "metrics": [
+        "9 / 9 通过",
+        "临时键残留 0",
+        "基线状态未变"
+      ],
+      "artifactIds": [
+        "design-system",
+        "run-suite"
+      ]
+    },
+    {
+      "id": "login",
+      "title": "双主题与鉴权边界检查 · 6 / 6 通过",
+      "category": "核心架构",
+      "status": "已验证",
+      "summary": "验证浅色/深色主题切换、本地持久化与附件下载隔离头。",
+      "details": [
+        "验证 HTML 附件强制以 attachment 下载且携带 nosniff 响应头。",
+        "验证无凭据存储与路径穿越拦截。"
+      ],
+      "sourceId": "design",
+      "version": "v1.0.0-template",
+      "metrics": [
+        "6 / 6 通过",
+        "安全头校验通过"
+      ],
+      "artifactIds": [
+        "design-system",
+        "preview-card"
+      ]
+    },
+    {
+      "id": "sandbox",
+      "title": "多轮沙盒演练与资源清理 · 24 / 24 正常通过",
+      "category": "平台治理",
+      "status": "已验证",
+      "summary": "基线 3 轮、隔离 3 轮及受控故障 3 轮的完整清理与回读验证。",
+      "details": [
+        "正常 6 轮共 24 项全部通过，故障 3 轮按预期退出码 1 终止。",
+        "累计创建 27 个演练资源，执行结束后全部回收，基线 8 条记录无变化。"
+      ],
+      "sourceId": "sandbox",
+      "version": "v1.0.0-template",
+      "build": "Sandbox #01",
+      "metrics": [
+        "正常 24 / 24",
+        "故障保留 3 轮",
+        "清理 27 / 27"
+      ],
+      "artifactIds": [
+        "run-sandbox"
+      ]
+    },
+    {
+      "id": "fault",
+      "title": "受控故障注入演练 · 3 类故障按预期拦截",
+      "category": "平台治理",
+      "status": "已验证",
+      "summary": "分别模拟初始化中断、业务断言失败与回读异常三种场景。",
+      "details": [
+        "故障轮次独立统计，不计入正常通过率。",
+        "异常中断后仍可触发资源清理与失败现场保留。"
+      ],
+      "sourceId": "sandbox",
+      "metrics": [
+        "3 类故障拦截",
+        "退出码 1",
+        "残留 0"
+      ],
+      "artifactIds": [
+        "run-sandbox"
+      ]
+    },
+    {
+      "id": "admission",
+      "title": "准入规则检查样例",
+      "category": "平台治理",
+      "status": "已验证",
+      "summary": "展示静态规则检查放行、缺省拦截与人工语义复核三种状态。",
+      "details": [
+        "涵盖语法规范、依赖声明、断言完整性、凭据安全与元信息 5 类检查。",
+        "支持在面板内切换不同样例状态并查看对应配置源码。"
+      ],
+      "sourceId": "config",
+      "metrics": [
+        "5 类检查规则",
+        "3 种状态示例"
+      ],
+      "artifactIds": [
+        "sample-pass"
+      ]
+    },
+    {
+      "id": "assets",
+      "title": "六类工程资产拓扑关联",
+      "category": "研发效能",
+      "status": "已验证",
+      "summary": "将需求、设计、配置、模块、仓库版本与执行任务绑定至同一批次快照。",
+      "details": [
+        "任意上游变更均会标记旧绑定待复核，避免版本错配。",
+        "支持在工作台内按唯一标识跳转对应产物正文。"
+      ],
+      "sourceId": "pipeline",
+      "metrics": [
+        "6 类资产关联",
+        "版本一致性校验"
+      ],
+      "artifactIds": [
+        "run-pipeline",
+        "arch-overview"
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "端到端全链路串联回执 · 3 / 3 通过",
+      "category": "研发效能",
+      "status": "已验证",
+      "summary": "从任务输入、评估、转换、准入、远程执行到结果回收的 6 节点闭环。",
+      "details": [
+        "对应 6 节点交互步进器，点击每个节点可独立预览阶段详情。",
+        "回收阶段包含门禁判定、缓存键回读与零残留证明。"
+      ],
+      "sourceId": "pipeline",
+      "version": "a1b2c3d4e",
+      "build": "Run #12",
+      "metrics": [
+        "3 / 3 通过",
+        "耗时 42.6 秒",
+        "门禁 passed"
+      ],
+      "artifactIds": [
+        "run-pipeline"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "规则纠偏与人工复核示例",
+      "category": "质量验证",
+      "status": "已验证",
+      "summary": "展示自动化生成产物在静态检查后如何经由人工复核修正边界问题。",
+      "details": [
+        "静态检查通过不替代人工语义与边界确认。",
+        "保留原始稿、修订原因与最终确认版本，便于复盘审计。"
+      ],
+      "sourceId": "report",
+      "metrics": [
+        "保留修订历史",
+        "人工签收边界清晰"
+      ],
+      "artifactIds": [
+        "verification-report"
+      ]
+    },
+    {
+      "id": "metrics",
+      "title": "质量自检报告与用例明细",
+      "category": "质量验证",
+      "status": "已验证",
+      "summary": "内置 6 条自检用例的结构化报告示例，演示 ReportExplorer 过滤与抽屉。",
+      "details": [
+        "支持点击顶部计数标签快速过滤对应状态的用例列表。",
+        "点击单行可打开详情抽屉查看前置条件、步骤、结果与证据附件。"
+      ],
+      "sourceId": "report",
+      "metrics": [
+        "5 通过",
+        "1 待观察"
+      ],
+      "artifactIds": [
+        "verification-report"
+      ]
+    },
+    {
+      "id": "review",
+      "title": "阶段复盘与路线规划归档",
+      "category": "阶段复盘",
+      "status": "已完成",
+      "summary": "对应三阶段路线图与 12 周迭代目录的基础结构。",
+      "details": [
+        "第一阶段已完成底座构建，第二阶段进入流水线与扩展验证。",
+        "所有后续阶段计划与已完成成果严格区分展示。"
+      ],
+      "sourceId": "plan",
+      "metrics": [
+        "3 个阶段",
+        "12 周目录"
+      ],
+      "artifactIds": [
+        "milestone-plan"
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "id": 1,
+      "range": "W01 · 第 1 周",
+      "title": "底座工程与设计令牌",
+      "plan": "搭建 React + FastAPI 同源热更新工程骨架，定义浅色/深色两套 CSS 变量。",
+      "result": "完成项目初始化、主题系统与首屏无闪烁注入脚本。",
+      "deviation": "额外补充 View Transitions 圆形扩散动画与低动态效果降级。",
+      "sourceId": "arch"
+    },
+    {
+      "id": 2,
+      "range": "W02 · 第 2 周",
+      "title": "动态背景与交互组件",
+      "plan": "实现全局极光网格、3D 点阵地形与卡片指针聚光交互。",
+      "result": "完成 TechBackdrop、ParticleField 与 CountUp 动效组件。",
+      "deviation": "针对高分屏 DPR 与页面隐藏状态优化了 Canvas 帧率控制。",
+      "sourceId": "design"
+    },
+    {
+      "id": 3,
+      "range": "W03 · 第 3 周",
+      "title": "演练面板与链路回放",
+      "plan": "构建多轮演练表格、6 节点链路步进器与结构化回执查看器。",
+      "result": "完成 ArchivedExecution 与演示模式七章键盘翻页。",
+      "deviation": "增加了专注全屏模式与 Hash 路由状态快照恢复。",
+      "sourceId": "suite"
+    },
+    {
+      "id": 4,
+      "range": "W04 · 第 4 周",
+      "title": "材料库与安全归档",
+      "plan": "完善本地 SQLite 材料增改、附件上传校验与数据备份脚本。",
+      "result": "完成 20 MB 上传限制、nosniff 下载头与端到端单测覆盖。",
+      "deviation": "按模板化目标完成全量示例数据脱敏与容器化配置。",
+      "sourceId": "report"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "title": "底座架构与规范",
+      "subtitle": "主题系统、动态背景与交互外壳",
+      "range": "第 1–4 周",
+      "status": "已完成",
+      "goal": "建立完整的双主题门户骨架、状态恢复路由与只读证据展示能力。",
+      "weeks": [
+        {
+          "title": "底座工程与设计令牌",
+          "range": "第 1 周",
+          "description": "搭建前后端热更新架构与双主题变量体系。"
+        },
+        {
+          "title": "动态背景与交互组件",
+          "range": "第 2 周",
+          "description": "实现 Canvas 点阵地形、流光曲线与指针聚光。"
+        },
+        {
+          "title": "演练面板与链路回放",
+          "range": "第 3 周",
+          "description": "实现 6 节点链路步进器与七章演示模式。"
+        },
+        {
+          "title": "材料库与安全归档",
+          "range": "第 4 周",
+          "description": "完成本地材料库 CRUD、安全校验与备份脚本。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "自动化流水线与门禁",
+      "subtitle": "多环境验证、双入口契约与报告浏览",
+      "range": "第 5–8 周",
+      "status": "当前阶段",
+      "goal": "围绕真实工作流接入结构化报告、发布流水三态验证与团队协同反馈。",
+      "weeks": [
+        {
+          "title": "数据源契约对齐",
+          "range": "第 5 周",
+          "description": "梳理业务系统只读快照接口与统一数据模型。"
+        },
+        {
+          "title": "发布流水接入演练",
+          "range": "第 6 周",
+          "description": "验证成功、失败、中断三态门禁与回执归档。"
+        },
+        {
+          "title": "Web / CLI 协同任务",
+          "range": "第 7 周",
+          "description": "统一任务标识、状态查询与幂等保护示例。"
+        },
+        {
+          "title": "阶段复盘与遗留收口",
+          "range": "第 8 周",
+          "description": "汇总使用反馈，关闭第二阶段待办事项。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "多团队推广与度量",
+      "subtitle": "规模化复用、度量沉淀与最终交付",
+      "range": "第 9–12 周",
+      "status": "后续计划",
+      "goal": "沉淀跨团队模板复用文档、长期运行度量看板与最终交付清单。",
+      "weeks": [
+        {
+          "title": "多项目模板适配",
+          "range": "第 9 周",
+          "description": "支持不同团队按配置快速定制栏目与主题。"
+        },
+        {
+          "title": "度量指标看板扩展",
+          "range": "第 10 周",
+          "description": "补充趋势图表与周期性汇总视图。"
+        },
+        {
+          "title": "稳定性与性能优化",
+          "range": "第 11 周",
+          "description": "优化大文档分章渲染与容器镜像体积。"
+        },
+        {
+          "title": "最终归档与交付",
+          "range": "第 12 周",
+          "description": "完成全部阶段文档归档与模板发布检查。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "del-arch",
+      "category": "核心架构",
+      "title": "前后端同源热更新工程架构",
+      "date": "第 1 周 · 已完成",
+      "status": "已归档",
+      "note": "包含 Vite 代理、FastAPI 服务与后台进程管理器。",
+      "evidenceId": "regression",
+      "artifactIds": [
+        "arch-overview"
+      ]
+    },
+    {
+      "id": "del-ui",
+      "category": "核心架构",
+      "title": "双主题视觉系统与动态背景",
+      "date": "第 2 周 · 已完成",
+      "status": "已归档",
+      "note": "浅色/深色两套令牌、ParticleField 与 View Transition。",
+      "evidenceId": "login",
+      "artifactIds": [
+        "design-system",
+        "preview-card"
+      ]
+    },
+    {
+      "id": "del-suite",
+      "category": "研发效能",
+      "title": "基准套件执行回执视图",
+      "date": "第 3 周 · 已完成",
+      "status": "已归档",
+      "note": "支持用例检索、阶段耗时展开与 JSON 原始摘录。",
+      "evidenceId": "regression",
+      "artifactIds": [
+        "run-suite"
+      ]
+    },
+    {
+      "id": "del-sandbox",
+      "category": "平台治理",
+      "title": "多轮沙盒演练与故障隔离示例",
+      "date": "第 3 周 · 已完成",
+      "status": "已归档",
+      "note": "基线/隔离/故障三态分离统计与清理证明。",
+      "evidenceId": "sandbox",
+      "artifactIds": [
+        "run-sandbox"
+      ]
+    },
+    {
+      "id": "del-config",
+      "category": "平台治理",
+      "title": "准入规则检查与配置片段",
+      "date": "第 3 周 · 已完成",
+      "status": "已归档",
+      "note": "代码片段阅读、规则标签与三态样例切换。",
+      "evidenceId": "admission",
+      "artifactIds": [
+        "sample-pass"
+      ]
+    },
+    {
+      "id": "del-pipeline",
+      "category": "研发效能",
+      "title": "端到端 6 节点链路步进器",
+      "date": "第 4 周 · 已完成",
+      "status": "已归档",
+      "note": "交互式阶段详情与运行结果回执条。",
+      "evidenceId": "pipeline",
+      "artifactIds": [
+        "run-pipeline"
+      ]
+    },
+    {
+      "id": "del-report",
+      "category": "质量验证",
+      "title": "结构化报告与用例浏览器",
+      "date": "第 4 周 · 已完成",
+      "status": "已归档",
+      "note": "指标过滤、表格检索与详情抽屉。",
+      "evidenceId": "metrics",
+      "artifactIds": [
+        "verification-report"
+      ]
+    },
+    {
+      "id": "del-plan",
+      "category": "阶段复盘",
+      "title": "三阶段路线图与持续归档方案",
+      "date": "第 5–12 周 · 进行中",
+      "status": "阶段计划",
+      "note": "支持后续阶段动态补充材料与遗留跟踪。",
+      "evidenceId": "review",
+      "artifactIds": [
+        "milestone-plan"
+      ]
+    }
+  ],
+  "reference": {
+    "links": {
+      "pass": "https://example.com/samples/pass",
+      "blocked": "https://example.com/samples/blocked",
+      "pipeline": "https://example.com/runs/12",
+      "receipt": "https://example.com/reports/receipt-12"
+    },
+    "sandbox": {
+      "rounds": [
+        {
+          "name": "baseline-1",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.4
+        },
+        {
+          "name": "baseline-2",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              105,
+              106,
+              107,
+              108
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.3
+        },
+        {
+          "name": "baseline-3",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              109,
+              110,
+              111,
+              112
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "isolation-1",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              201,
+              202,
+              203,
+              204
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.6
+        },
+        {
+          "name": "isolation-2",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              205,
+              206,
+              207,
+              208
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "isolation-3",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              209,
+              210,
+              211,
+              212
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.7
+        },
+        {
+          "name": "fault-setup",
+          "mode": "fault",
+          "fault": "setup",
+          "exit_code": 1,
+          "execution": {
+            "passed": 0,
+            "failed": 1,
+            "not_run": 3
+          },
+          "readback": {
+            "created_ids": [
+              301
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 0.6
+        },
+        {
+          "name": "fault-assertion",
+          "mode": "fault",
+          "fault": "assertion",
+          "exit_code": 1,
+          "execution": {
+            "passed": 2,
+            "failed": 1,
+            "not_run": 1
+          },
+          "readback": {
+            "created_ids": [
+              302
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 0.9
+        },
+        {
+          "name": "fault-readback",
+          "mode": "fault",
+          "fault": "readback",
+          "exit_code": 1,
+          "execution": {
+            "passed": 3,
+            "failed": 1,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              303
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.1
+        }
+      ]
+    },
+    "records": {
+      "framework": {
+        "title": "基准套件执行摘录 · 只读示例",
+        "source": "https://example.com/ci/suite/12",
+        "data": {
+          "code_version": "v1.0.0-template",
+          "started_at": "2026-01-30T08:00:00Z",
+          "environment": "local-sandbox",
+          "exit_code": 0,
+          "collection": {
+            "selected": 120,
+            "complete": true
+          },
+          "execution": {
+            "passed": 120,
+            "failed": 0,
+            "skipped": 0,
+            "not_run": 0
+          },
+          "cases": [
+            {
+              "nodeid": "tests/ui/theme_transition.spec",
+              "instance_id": "suite-01",
+              "outcome": "passed",
+              "phases": [
+                {
+                  "phase": "setup",
+                  "outcome": "passed",
+                  "duration_seconds": 0.12
+                },
+                {
+                  "phase": "call",
+                  "outcome": "passed",
+                  "duration_seconds": 0.45
+                },
+                {
+                  "phase": "teardown",
+                  "outcome": "passed",
+                  "duration_seconds": 0.08
+                }
+              ]
+            },
+            {
+              "nodeid": "tests/ui/backdrop_canvas.spec",
+              "instance_id": "suite-02",
+              "outcome": "passed",
+              "phases": [
+                {
+                  "phase": "setup",
+                  "outcome": "passed",
+                  "duration_seconds": 0.1
+                },
+                {
+                  "phase": "call",
+                  "outcome": "passed",
+                  "duration_seconds": 0.38
+                },
+                {
+                  "phase": "teardown",
+                  "outcome": "passed",
+                  "duration_seconds": 0.06
+                }
+              ]
+            },
+            {
+              "nodeid": "tests/api/materials_storage.spec",
+              "instance_id": "suite-03",
+              "outcome": "passed",
+              "phases": [
+                {
+                  "phase": "setup",
+                  "outcome": "passed",
+                  "duration_seconds": 0.15
+                },
+                {
+                  "phase": "call",
+                  "outcome": "passed",
+                  "duration_seconds": 0.52
+                },
+                {
+                  "phase": "teardown",
+                  "outcome": "passed",
+                  "duration_seconds": 0.09
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "assets": {
+        "title": "六类资产拓扑快照 · 只读示例",
+        "source": "https://example.com/assets/snapshot",
+        "data": {
+          "requirement": "PLAT-101 · r12",
+          "cases": [
+            "CASE-001",
+            "CASE-002",
+            "CASE-003"
+          ],
+          "module": "portal-core",
+          "commit": "a1b2c3d4e",
+          "pipelineRun": "Run #12",
+          "status": "aligned"
+        }
+      },
+      "chain": {
+        "title": "端到端流水线回执 · 只读示例",
+        "source": "https://example.com/ci/pipeline/12",
+        "data": {
+          "recorded_at": "2026-01-30T09:15:00Z",
+          "work_item": "PLAT-101",
+          "scope": {
+            "revision": 12
+          },
+          "pipeline_duration_seconds": 42.6,
+          "cache_keys_created": 3,
+          "cache_residual_keys": 0,
+          "run": {
+            "id": "run-20260130-12",
+            "commit": "a1b2c3d4e",
+            "environment": "staging-example",
+            "status": "succeeded",
+            "summary": {
+              "passed": 3,
+              "failed": 0,
+              "errors": 0,
+              "skipped": 0,
+              "notExecuted": 0
+            },
+            "gate": {
+              "status": "passed",
+              "reason": "示例模板流水线门禁规则全部满足，可追溯至对应版本快照。"
+            },
+            "caseResults": [
+              {
+                "caseId": "NODE-01",
+                "status": "passed"
+              },
+              {
+                "caseId": "NODE-02",
+                "status": "passed"
+              },
+              {
+                "caseId": "NODE-03",
+                "status": "passed"
+              }
+            ]
+          },
+          "business_observations": [
+            {
+              "caseId": "NODE-01",
+              "observations": [
+                {
+                  "path": "/api/health",
+                  "http": 200,
+                  "ret": 0
+                }
+              ],
+              "readback": {
+                "residual_keys": [],
+                "source_session_unchanged": true
+              }
+            },
+            {
+              "caseId": "NODE-02",
+              "observations": [
+                {
+                  "path": "/api/showcase",
+                  "http": 200,
+                  "ret": 0
+                }
+              ],
+              "readback": {
+                "residual_keys": [],
+                "source_session_unchanged": true
+              }
+            },
+            {
+              "caseId": "NODE-03",
+              "observations": [
+                {
+                  "path": "/api/artifacts",
+                  "http": 200,
+                  "ret": 0
+                }
+              ],
+              "readback": {
+                "residual_keys": [],
+                "source_session_unchanged": true
+              }
+            }
+          ]
+        }
+      },
+      "sandbox-baseline-1": {
+        "title": "演练轮次摘录 · baseline-1",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "baseline-1",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.4
+        }
+      },
+      "sandbox-baseline-2": {
+        "title": "演练轮次摘录 · baseline-2",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "baseline-2",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              105,
+              106,
+              107,
+              108
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.3
+        }
+      },
+      "sandbox-baseline-3": {
+        "title": "演练轮次摘录 · baseline-3",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "baseline-3",
+          "mode": "baseline",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              109,
+              110,
+              111,
+              112
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.5
+        }
+      },
+      "sandbox-isolation-1": {
+        "title": "演练轮次摘录 · isolation-1",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "isolation-1",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              201,
+              202,
+              203,
+              204
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.6
+        }
+      },
+      "sandbox-isolation-2": {
+        "title": "演练轮次摘录 · isolation-2",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "isolation-2",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              205,
+              206,
+              207,
+              208
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.5
+        }
+      },
+      "sandbox-isolation-3": {
+        "title": "演练轮次摘录 · isolation-3",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "isolation-3",
+          "mode": "isolation",
+          "fault": "",
+          "exit_code": 0,
+          "execution": {
+            "passed": 4,
+            "failed": 0,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              209,
+              210,
+              211,
+              212
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.7
+        }
+      },
+      "sandbox-fault-setup": {
+        "title": "演练轮次摘录 · fault-setup",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "fault-setup",
+          "mode": "fault",
+          "fault": "setup",
+          "exit_code": 1,
+          "execution": {
+            "passed": 0,
+            "failed": 1,
+            "not_run": 3
+          },
+          "readback": {
+            "created_ids": [
+              301
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 0.6
+        }
+      },
+      "sandbox-fault-assertion": {
+        "title": "演练轮次摘录 · fault-assertion",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "fault-assertion",
+          "mode": "fault",
+          "fault": "assertion",
+          "exit_code": 1,
+          "execution": {
+            "passed": 2,
+            "failed": 1,
+            "not_run": 1
+          },
+          "readback": {
+            "created_ids": [
+              302
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 0.9
+        }
+      },
+      "sandbox-fault-readback": {
+        "title": "演练轮次摘录 · fault-readback",
+        "source": "https://example.com/ci/sandbox/1",
+        "data": {
+          "name": "fault-readback",
+          "mode": "fault",
+          "fault": "readback",
+          "exit_code": 1,
+          "execution": {
+            "passed": 3,
+            "failed": 1,
+            "not_run": 0
+          },
+          "readback": {
+            "created_ids": [
+              303
+            ],
+            "residual_ids": [],
+            "baseline_missing_ids": [],
+            "baseline_changed_ids": []
+          },
+          "duration_seconds": 1.1
+        }
+      }
+    }
+  }
+}
